@@ -46,6 +46,11 @@ Codeforces-Sheet-02-Loops/
 ├── Problem-m.cpp
 ├── Problem-n.cpp
 ├── Problem-o.cpp
+├── Problem-p.cpp
+├── Problem-q.cpp
+├── Problem-r.cpp
+├── Problem-s.cpp
+├── Problem-t.cpp
 │
 └── README.md
 ```
